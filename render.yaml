@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: jp-gateway
+    runtime: docker
+    plan: free
+    envVars:
+      - key: UUID_AUTO
+        sync: false
+      - key: UUID_PIN
+        sync: false
+      - key: WS_PATH
+        value: /ws
